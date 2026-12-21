@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "strongholdcontrol",
+  "version": "1.0.0",
+  "name": "StrongholdControl",
+  "description": "Limits YUNG's Better Strongholds to the first configured ring section (three strongholds).",
+  "authors": ["StrongholdControl"],
+  "license": "MIT",
+  "environment": "*",
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "minecraft": "1.19.2",
+    "betterstrongholds": "*"
+  }
+}

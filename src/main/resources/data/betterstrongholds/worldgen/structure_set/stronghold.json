@@ -1,0 +1,17 @@
+{
+  "structures": [
+    {
+      "structure": "betterstrongholds:stronghold",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "salt": 596881924,
+    "spacing": 80,
+    "separation": 50,
+    "chunk_distance_to_first_ring": 80,
+    "ring_chunk_thickness": 96,
+    "max_ring_section": 1,
+    "type": "betterstrongholds:stronghold"
+  }
+}
